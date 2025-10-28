@@ -1,0 +1,18 @@
+# python 3.11.8
+matplotlib 
+plotly
+scikit-learn
+pdfplumber
+pandas
+selenium
+streamlit
+
+torch==2.2
+transformers>=4.37.0
+accelerate 
+langchain
+langchain-qwq
+
+notebook 
+camelot-py
+extractor

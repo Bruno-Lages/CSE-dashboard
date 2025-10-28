@@ -1,0 +1,8 @@
+*.pdf
+*.json
+*.csv
+*.xml
+env
+.python-version
+**/__pycache__
+logs
